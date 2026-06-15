@@ -29,6 +29,11 @@ Thumbs.db
 .claude-session-state.json
 memory/
 
+# Project docs (keep local only)
+CLAUDE.md
+learn.md
+docs/
+
 # Env
 .env.local
 .env.*.local
